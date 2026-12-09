@@ -1,2 +1,26 @@
-# PARTITION_Telechargement
-Application pédagogique de création sonore et audiovisuelle
+# PARTITION
+
+Application expérimentale de création sonore et audiovisuelle pour les ateliers pédagogiques.
+
+## Android — télécharger
+
+[**Accéder à la dernière version de PARTITION**](https://github.com/poscail/PARTITION_Telechargement/releases/latest)
+
+Sur la page de la version, télécharger le fichier **PARTITION-Android.apk** dans la rubrique Assets (et non les archives Source code).
+
+1. Ouvrir le fichier APK téléchargé.
+2. Si Android le demande, autoriser l'installation depuis le navigateur ou le gestionnaire de fichiers.
+3. Ouvrir PARTITION et autoriser le microphone et la caméra selon les besoins.
+
+Aucun compte GitHub ni connexion Internet nécessaires pour utiliser l'application après installation.
+
+## Version expérimentale 0.7.3
+
+- Captation audio native Android et montage par cartouches.
+- Timeline avec zoom, lecture et enregistrement des événements LIVE.
+- Retour casque USB ou filaire, désactivé par défaut. Commencer à faible volume ; la latence varie selon le matériel.
+- Import et export de projets.
+
+Version autonome : le montage collectif et iOS ne sont pas inclus. Captation et monitoring testés sur un Samsung, pas sur l'ensemble des modèles Android. En cas de mise à jour refusée, exporter les projets avant toute désinstallation. Les enregistrements restent locaux dans le fonctionnement autonome.
+
+Ce dépôt est destiné à la distribution de l'application, non à la publication de ses sources.
