@@ -4,6 +4,10 @@
 
 Application expérimentale de création sonore et audiovisuelle pour les ateliers pédagogiques de l’ENSAV. Projet pédagogique en développement, non présenté comme une publication officielle de l’université.
 
+## iPhone / iPad — ouvrir dans Safari
+
+[**Ouvrir PARTITION Web**](https://poscail.github.io/PARTITION_Telechargement/ios.html) (après activation de GitHub Pages). Bêta à tester sur iPhone : autoriser le micro, exporter le projet avec ses médias avant de fermer la page. Pas de monitoring natif ni de montage collectif.
+
 ## Android — télécharger
 
 [**Accéder à la dernière version de PARTITION**](https://github.com/poscail/PARTITION_Telechargement/releases/latest)
@@ -25,4 +29,4 @@ Aucun compte GitHub ni connexion Internet nécessaires pour utiliser l'applicati
 
 Version autonome : le montage collectif et iOS ne sont pas inclus. Captation et monitoring testés sur un Samsung, pas sur l'ensemble des modèles Android. En cas de mise à jour refusée, exporter les projets avant toute désinstallation. Les enregistrements restent locaux dans le fonctionnement autonome.
 
-Ce dépôt est destiné à la distribution de l'application, non à la publication de ses sources.
+Ce dépôt contient la version web autonome et les téléchargements Android. Les sources natives Android restent privées.
