@@ -1,6 +1,8 @@
+<img src="https://www.univ-tlse2.fr/medias/photo/ensav-logo-hd-rvb_1764685189002-png?ID_FICHE=370123" alt="ENSAV — École publique de cinéma" width="100" align="right">
+
 # PARTITION
 
-Application expérimentale de création sonore et audiovisuelle pour les ateliers pédagogiques.
+Application expérimentale de création sonore et audiovisuelle pour les ateliers pédagogiques de l’ENSAV. Projet pédagogique en développement, non présenté comme une publication officielle de l’université.
 
 ## Android — télécharger
 
