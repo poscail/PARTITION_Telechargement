@@ -1,4 +1,4 @@
-const nameCache='partition-essai-iphone-fb44634ff6a370aa';
+const nameCache='partition-essai-iphone-d9973a3957d6b36e';
 const entry=new URL('./',self.registration.scope).href;
 self.addEventListener('install',e=>e.waitUntil((async()=>{
  const r=await fetch(entry,{cache:'reload'});
